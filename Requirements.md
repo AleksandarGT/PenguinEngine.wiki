@@ -10,6 +10,9 @@ PenguinEngine is a web application which allows users to create and track trips 
 1. All users must be able to login in the website via google account.
 1. All users must be able to logout from the website.
 1. All users must be able to view and change his profile settings such as password, avatar, address.
+
+***
+
 1. Customer must be able to search for locations.
 1. Customer must be able to view a brief summary for a location.
 1. Customer must be able to add locations to his wish list.
