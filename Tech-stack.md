@@ -1,3 +1,6 @@
+![](https://i.imgur.com/qc9okwt.png)
+
+
 # Introduction
 There weren't many requirements for the technologies that had to be used for this project aside from an OOP language for the backend and to have the whole project as a distributed system. The project is created headless, so the back-end shares content only via a RESTful API so it can be displayed on any device.
 
