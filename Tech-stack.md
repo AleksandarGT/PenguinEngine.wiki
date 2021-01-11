@@ -20,7 +20,6 @@ Usually the authentication is created in the backend, however since our focus is
 # Data Persistence
 The database is an Azure hosted **SQL Server**. It's a relational-database, which I believe should be better at handling the volume of data, which the website will produce. NoSQL was in consideration, however as for the moment the project won't store that much information but it's always an option when it comes to scalability.
 
-
-# TODO
-**Testing,**
-**DEVOPS**
+# Testing
+For my project I had to make sure both the back-end and front-end are tested that's why I decided to use integration tests for NET Core (XUnit with DI), I have tested all important services for the essential work of my back-end. 
+For the front-end I use Cypress E2E Testing on vue.js
